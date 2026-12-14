@@ -1,0 +1,5 @@
+I like machine learning.
+I like deep learning.
+Tokenization turns text into tokens.
+Embeddings turn token IDs into vectors.
+Rare words can be split into subwords.
